@@ -1,5 +1,5 @@
 # 🛡️ Automated Security & Mutation Audit Log
-Generated on: Sun Nov 29 09:58:45 UTC 2026
+Generated on: Mon Nov 30 11:15:41 UTC 2026
 ---
 ## 📦 Dependency License & Advisory Checks (cargo-deny)
 ```text
@@ -9,13 +9,13 @@ Generated on: Sun Nov 29 09:58:45 UTC 2026
 [0m[36m20[0m [0m[36m│[0m [0m[31munlicensed[0m = "deny"
    [0m[36m│[0m [0m[31m━━━━━━━━━━[0m
 
-2026-11-29 09:58:45 [[31mERROR[0m] failed to validate configuration file /home/runner/work/PropChain-contract/PropChain-contract/deny.toml[0m
+2026-11-30 11:15:41 [[31mERROR[0m] failed to validate configuration file /home/runner/work/PropChain-contract/PropChain-contract/deny.toml[0m
 ```
 ---
 ## 🔍 Vulnerability Advisory Scans (cargo-audit)
 ```text
 [0m[0m[1m[32m    Fetching[0m advisory database from `https://github.com/RustSec/advisory-db.git`
-[0m[0m[1m[32m      Loaded[0m 1571 security advisories (from /home/runner/.cargo/advisory-db)
+[0m[0m[1m[32m      Loaded[0m 1590 security advisories (from /home/runner/.cargo/advisory-db)
 [0m[0m[1m[32m    Updating[0m crates.io index
 [0m[0m[1m[32m    Scanning[0m Cargo.lock for vulnerabilities (856 crate dependencies)
 [0m[0m[1m[31mCrate:    [0m crypto-bigint
@@ -25,6 +25,22 @@ Generated on: Sun Nov 29 09:58:45 UTC 2026
 [0m[0m[1m[31mID:       [0m RUSTSEC-2026-0387
 [0m[0m[1m[31mURL:      [0m https://github.com/RustCrypto/crypto-bigint/pull/1365
 [0m[0m[1m[31mSolution: [0m Upgrade to >=0.7.6
+
+[0m[0m[1m[31mCrate:    [0m curve25519-dalek
+[0m[0m[1m[31mVersion:  [0m 3.2.0
+[0m[0m[1m[31mTitle:    [0m Scalar Multiplication Arithmetic Bug in AVX-512 Backend
+[0m[0m[1m[31mDate:     [0m 2026-11-29
+[0m[0m[1m[31mID:       [0m RUSTSEC-2026-0620
+[0m[0m[1m[31mURL:      [0m https://rustsec.org/advisories/RUSTSEC-2026-0620
+[0m[0m[1m[31mSolution: [0m Upgrade to >=5.1.0
+
+[0m[0m[1m[31mCrate:    [0m curve25519-dalek
+[0m[0m[1m[31mVersion:  [0m 4.1.3
+[0m[0m[1m[31mTitle:    [0m Scalar Multiplication Arithmetic Bug in AVX-512 Backend
+[0m[0m[1m[31mDate:     [0m 2026-11-29
+[0m[0m[1m[31mID:       [0m RUSTSEC-2026-0620
+[0m[0m[1m[31mURL:      [0m https://rustsec.org/advisories/RUSTSEC-2026-0620
+[0m[0m[1m[31mSolution: [0m Upgrade to >=5.1.0
 
 [0m[0m[1m[31mCrate:    [0m h2
 [0m[0m[1m[31mVersion:  [0m 0.3.27
@@ -419,7 +435,7 @@ Generated on: Sun Nov 29 09:58:45 UTC 2026
 [0m[0m[1m[33mVersion:  [0m 0.9.8
 [0m[0m[1m[33mWarning:  [0m yanked
 
-[0m[0m[1m[31merror:[0m 23 vulnerabilities found!
+[0m[0m[1m[31merror:[0m 25 vulnerabilities found!
 [0m[0m[1m[33mwarning:[0m 27 allowed warnings found
 ```
 ---
@@ -468,31 +484,31 @@ workspace: /home/runner/work/PropChain-contract/PropChain-contract/Cargo.toml
 [1m[92m   Compiling[0m serde v1.0.228
 [1m[92m   Compiling[0m rustversion v1.0.22
 [1m[92m   Compiling[0m unicode-xid v0.2.6
-[1m[92m   Compiling[0m winnow v1.0.2
 [1m[92m   Compiling[0m indexmap v2.14.0
 [1m[92m   Compiling[0m syn v2.0.117
+[1m[92m   Compiling[0m winnow v1.0.2
 [1m[92m   Compiling[0m toml_datetime v1.1.1+spec-1.1.0
-[1m[92m   Compiling[0m toml_parser v1.1.2+spec-1.1.0
 [1m[92m   Compiling[0m const_format_proc_macros v0.2.34
-[1m[92m   Compiling[0m toml_edit v0.25.11+spec-1.1.0
+[1m[92m   Compiling[0m toml_parser v1.1.2+spec-1.1.0
 [1m[92m   Compiling[0m version_check v0.9.5
+[1m[92m   Compiling[0m toml_edit v0.25.11+spec-1.1.0
 [1m[92m   Compiling[0m generic-array v0.14.7
-[1m[92m   Compiling[0m cfg-if v1.0.4
 [1m[92m   Compiling[0m syn v1.0.109
+[1m[92m   Compiling[0m cfg-if v1.0.4
 [1m[92m   Compiling[0m proc-macro-crate v3.5.0
 [1m[92m   Compiling[0m zmij v1.0.21
 [1m[92m   Compiling[0m strsim v0.10.0
-[1m[92m   Compiling[0m serde_json v1.0.149
 [1m[92m   Compiling[0m ident_case v1.0.1
 [1m[92m   Compiling[0m once_cell v1.21.4
 [1m[92m   Compiling[0m fnv v1.0.7
+[1m[92m   Compiling[0m serde_json v1.0.149
 [1m[92m   Compiling[0m konst_macro_rules v0.2.19
 [1m[92m   Compiling[0m konst v0.2.20
 [1m[92m   Compiling[0m parity-scale-codec v3.7.5
 [1m[92m   Compiling[0m arrayvec v0.7.6
 [1m[92m   Compiling[0m const_format v0.2.36
-[1m[92m   Compiling[0m byte-slice-cast v1.2.3
 [1m[92m   Compiling[0m memchr v2.8.0
+[1m[92m   Compiling[0m byte-slice-cast v1.2.3
 [1m[92m   Compiling[0m winnow v0.5.40
 [1m[92m   Compiling[0m serde_derive v1.0.228
 [1m[92m   Compiling[0m parity-scale-codec-derive v3.7.5
@@ -500,11 +516,11 @@ workspace: /home/runner/work/PropChain-contract/PropChain-contract/Cargo.toml
 [1m[92m   Compiling[0m darling_core v0.14.4
 [1m[92m   Compiling[0m derive_more-impl v1.0.0
 [1m[92m   Compiling[0m scale-info-derive v2.11.6
+[1m[92m   Compiling[0m toml_datetime v0.6.11
 [1m[92m   Compiling[0m derive_more v0.99.20
 [1m[92m   Compiling[0m darling_macro v0.14.4
-[1m[92m   Compiling[0m toml_datetime v0.6.11
-[1m[92m   Compiling[0m darling v0.14.4
 [1m[92m   Compiling[0m toml_edit v0.19.15
+[1m[92m   Compiling[0m darling v0.14.4
 [1m[92m   Compiling[0m serde_derive_internals v0.29.1
 [1m[92m   Compiling[0m schemars v0.8.22
 [1m[92m   Compiling[0m itoa v1.0.18
@@ -513,8 +529,8 @@ workspace: /home/runner/work/PropChain-contract/PropChain-contract/Cargo.toml
 [1m[92m   Compiling[0m typenum v1.20.0
 [1m[92m   Compiling[0m proc-macro-crate v1.3.1
 [1m[92m   Compiling[0m smallvec v1.15.1
-[1m[92m   Compiling[0m scale-decode-derive v0.11.1
 [1m[92m   Compiling[0m scale-encode-derive v0.6.0
+[1m[92m   Compiling[0m scale-decode-derive v0.11.1
 [1m[92m   Compiling[0m derive_more v1.0.0
 [1m[92m   Compiling[0m aho-corasick v1.1.4
 [1m[92m   Compiling[0m regex-syntax v0.8.10
@@ -525,17 +541,17 @@ workspace: /home/runner/work/PropChain-contract/PropChain-contract/Cargo.toml
 [1m[92m   Compiling[0m block-buffer v0.10.4
 [1m[92m   Compiling[0m scale-type-resolver v0.1.1
 [1m[92m   Compiling[0m serde_spanned v0.6.9
-[1m[92m   Compiling[0m autocfg v1.5.0
+[1m[92m   Compiling[0m toml_write v0.1.2
+[1m[92m   Compiling[0m zerocopy v0.8.48
 [1m[92m   Compiling[0m winnow v0.7.15
 [1m[92m   Compiling[0m subtle v2.6.1
-[1m[92m   Compiling[0m zerocopy v0.8.48
-[1m[92m   Compiling[0m toml_write v0.1.2
+[1m[92m   Compiling[0m autocfg v1.5.0
 [1m[92m   Compiling[0m digest v0.10.7
 [1m[92m   Compiling[0m num-traits v0.2.19
 [1m[92m   Compiling[0m getrandom v0.2.17
-[1m[92m   Compiling[0m shlex v1.3.0
-[1m[92m   Compiling[0m same-file v1.0.6
 [1m[92m   Compiling[0m find-msvc-tools v0.1.9
+[1m[92m   Compiling[0m same-file v1.0.6
+[1m[92m   Compiling[0m shlex v1.3.0
 [1m[92m   Compiling[0m regex v1.12.3
 [1m[92m   Compiling[0m toml_edit v0.22.27
 [1m[92m   Compiling[0m cc v1.2.61
@@ -543,48 +559,48 @@ workspace: /home/runner/work/PropChain-contract/PropChain-contract/Cargo.toml
 [1m[92m   Compiling[0m rand_core v0.6.4
 [1m[92m   Compiling[0m scale-bits v0.5.0
 [1m[92m   Compiling[0m derive-syn-parse v0.2.0
-[1m[92m   Compiling[0m common-path v1.0.0
-[1m[92m   Compiling[0m termcolor v1.4.1
-[1m[92m   Compiling[0m toml v0.8.23
-[1m[92m   Compiling[0m linkme-impl v0.3.36
 [1m[92m   Compiling[0m semver v1.0.28
+[1m[92m   Compiling[0m toml v0.8.23
+[1m[92m   Compiling[0m termcolor v1.4.1
+[1m[92m   Compiling[0m linkme-impl v0.3.36
+[1m[92m   Compiling[0m common-path v1.0.0
 [1m[92m   Compiling[0m rustc_version v0.4.1
-[1m[92m   Compiling[0m secp256k1-sys v0.9.2
 [1m[92m   Compiling[0m scale-decode v0.11.1
 [1m[92m   Compiling[0m docify_macros v0.2.9
+[1m[92m   Compiling[0m secp256k1-sys v0.9.2
 [1m[92m   Compiling[0m scale-encode v0.6.0
 [1m[92m   Compiling[0m zeroize_derive v1.4.3
 [1m[92m   Compiling[0m ink_prelude v5.1.1
-[1m[92m   Compiling[0m xxhash-rust v0.8.15
-[1m[92m   Compiling[0m cpufeatures v0.2.17
-[1m[92m   Compiling[0m paste v1.0.15
 [1m[92m   Compiling[0m keccak v0.1.6
 [1m[92m   Compiling[0m linkme v0.3.36
+[1m[92m   Compiling[0m xxhash-rust v0.8.15
+[1m[92m   Compiling[0m paste v1.0.15
+[1m[92m   Compiling[0m cpufeatures v0.2.17
 [1m[92m   Compiling[0m zeroize v1.8.2
 [1m[92m   Compiling[0m docify v0.2.9
 [1m[92m   Compiling[0m integer-sqrt v0.1.5
 [1m[92m   Compiling[0m curve25519-dalek v4.1.3
 [1m[92m   Compiling[0m ink_primitives v5.1.1
 [1m[92m   Compiling[0m ppv-lite86 v0.2.21
+[1m[92m   Compiling[0m log v0.4.29
+[1m[92m   Compiling[0m rand_chacha v0.3.1
 [1m[92m   Compiling[0m lazy_static v1.5.0
 [1m[92m   Compiling[0m static_assertions v1.1.0
-[1m[92m   Compiling[0m log v0.4.29
-[1m[92m   Compiling[0m sp-arithmetic v26.1.0
-[1m[92m   Compiling[0m rand_chacha v0.3.1
-[1m[92m   Compiling[0m bounded-collections v0.2.4
-[1m[92m   Compiling[0m rand v0.8.6
 [1m[92m   Compiling[0m Inflector v0.11.4
+[1m[92m   Compiling[0m sp-arithmetic v26.1.0
+[1m[92m   Compiling[0m rand v0.8.6
+[1m[92m   Compiling[0m bounded-collections v0.2.4
 [1m[92m   Compiling[0m sha2 v0.10.9
 [1m[92m   Compiling[0m impl-serde v0.4.0
 [1m[92m   Compiling[0m curve25519-dalek-derive v0.1.1
 [1m[92m   Compiling[0m sp-debug-derive v14.0.0
+[1m[92m   Compiling[0m byteorder v1.5.0
 [1m[92m   Compiling[0m bitflags v1.3.2
 [1m[92m   Compiling[0m either v1.15.0
-[1m[92m   Compiling[0m byteorder v1.5.0
-[1m[92m   Compiling[0m sp-weights v31.1.0
-[1m[92m   Compiling[0m itertools v0.12.1
 [1m[92m   Compiling[0m merlin v3.0.0
+[1m[92m   Compiling[0m itertools v0.12.1
 [1m[92m   Compiling[0m pallet-contracts-uapi v9.0.0
+[1m[92m   Compiling[0m sp-weights v31.1.0
 [1m[92m   Compiling[0m ink_metadata v5.1.1
 [1m[92m   Compiling[0m getrandom_or_panic v0.0.3
 [1m[92m   Compiling[0m blake2 v0.10.6
@@ -592,13 +608,13 @@ workspace: /home/runner/work/PropChain-contract/PropChain-contract/Cargo.toml
 [1m[92m   Compiling[0m sha3 v0.10.9
 [1m[92m   Compiling[0m derivative v2.2.0
 [1m[92m   Compiling[0m serde_bytes v0.11.19
+[1m[92m   Compiling[0m secp256k1 v0.28.2
 [1m[92m   Compiling[0m const_env_impl v0.1.5
-[1m[92m   Compiling[0m environmental v1.1.4
 [1m[92m   Compiling[0m arrayref v0.3.9
 [1m[92m   Compiling[0m array-bytes v6.2.3
-[1m[92m   Compiling[0m staging-xcm v11.0.0
-[1m[92m   Compiling[0m secp256k1 v0.28.2
+[1m[92m   Compiling[0m environmental v1.1.4
 [1m[92m   Compiling[0m schnorrkel v0.11.5
+[1m[92m   Compiling[0m staging-xcm v11.0.0
 [1m[92m   Compiling[0m ink_engine v5.1.1
 [1m[92m   Compiling[0m const_env v0.1.5
 [1m[92m   Compiling[0m ink_ir v5.1.1
@@ -614,14 +630,14 @@ workspace: /home/runner/work/PropChain-contract/PropChain-contract/Cargo.toml
 [1m[92m   Compiling[0m ink v5.1.1
 [1m[92m   Compiling[0m propchain-traits v1.0.0 (/home/runner/work/PropChain-contract/PropChain-contract/contracts/traits)
 [1m[92m   Compiling[0m propchain-bridge v1.0.0 (/home/runner/work/PropChain-contract/PropChain-contract/contracts/bridge)
-[1m[92m    Finished[0m `test` profile [optimized + partial debuginfo] target(s) in 51.03s
+[1m[92m    Finished[0m `test` profile [optimized + partial debuginfo] target(s) in 45.37s
 [1m[92m     Running[0m unittests src/lib.rs (target/debug/build/propchain-bridge/cbc23e3681725078/out/propchain_bridge-cbc23e3681725078)
 
 running 4 tests
-test bridge::tests::test_granular_pause_cross_chain_blocks_only_cross_chain ... ok
 test bridge::tests::test_granular_pause_new_requests_blocks_only_new_requests ... ok
-test bridge::tests::test_granular_pause_signing_blocks_only_signing ... ok
 test bridge::tests::test_granular_pause_execution_blocks_only_execution ... ok
+test bridge::tests::test_granular_pause_cross_chain_blocks_only_cross_chain ... ok
+test bridge::tests::test_granular_pause_signing_blocks_only_signing ... ok
 
 test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 59 filtered out; finished in 0.00s
 
@@ -641,7 +657,7 @@ workspace: /home/runner/work/PropChain-contract/PropChain-contract/Cargo.toml
 [1m[33mwarning[0m: `oracle` (manifest) generated 1 warning
 [1m[33mwarning[0m: contracts/lending/Cargo.toml: Found `feature = ...` in `target.'cfg(...)'.dependencies`. This key is not supported for selecting dependencies and will not work as expected. Use the [features] section instead: https://doc.rust-lang.org/cargo/reference/features.html
 [1m[33mwarning[0m: `propchain-lending` (manifest) generated 1 warning
-[1m[92m    Finished[0m `test` profile [optimized + partial debuginfo] target(s) in 0.15s
+[1m[92m    Finished[0m `test` profile [optimized + partial debuginfo] target(s) in 0.13s
 [1m[92m     Running[0m unittests src/lib.rs (target/debug/build/propchain-bridge/cbc23e3681725078/out/propchain_bridge-cbc23e3681725078)
 
 running 1 test
@@ -665,7 +681,7 @@ workspace: /home/runner/work/PropChain-contract/PropChain-contract/Cargo.toml
 [1m[33mwarning[0m: `oracle` (manifest) generated 1 warning
 [1m[33mwarning[0m: contracts/lending/Cargo.toml: Found `feature = ...` in `target.'cfg(...)'.dependencies`. This key is not supported for selecting dependencies and will not work as expected. Use the [features] section instead: https://doc.rust-lang.org/cargo/reference/features.html
 [1m[33mwarning[0m: `propchain-lending` (manifest) generated 1 warning
-[1m[92m    Finished[0m `test` profile [optimized + partial debuginfo] target(s) in 0.15s
+[1m[92m    Finished[0m `test` profile [optimized + partial debuginfo] target(s) in 0.13s
 [1m[92m     Running[0m unittests src/lib.rs (target/debug/build/propchain-bridge/cbc23e3681725078/out/propchain_bridge-cbc23e3681725078)
 
 running 1 test
@@ -690,16 +706,16 @@ workspace: /home/runner/work/PropChain-contract/PropChain-contract/Cargo.toml
 [1m[33mwarning[0m: contracts/lending/Cargo.toml: Found `feature = ...` in `target.'cfg(...)'.dependencies`. This key is not supported for selecting dependencies and will not work as expected. Use the [features] section instead: https://doc.rust-lang.org/cargo/reference/features.html
 [1m[33mwarning[0m: `propchain-lending` (manifest) generated 1 warning
 [1m[92m   Compiling[0m getrandom v0.3.4
-[1m[92m   Compiling[0m regex-syntax v0.8.10
 [1m[92m   Compiling[0m unarray v0.1.4
 [1m[92m   Compiling[0m bitflags v2.11.1
+[1m[92m   Compiling[0m regex-syntax v0.8.10
 [1m[92m   Compiling[0m rand_core v0.9.5
 [1m[92m   Compiling[0m rand v0.9.4
 [1m[92m   Compiling[0m rand_xorshift v0.4.0
 [1m[92m   Compiling[0m rand_chacha v0.9.0
 [1m[92m   Compiling[0m proptest v1.11.0
 [1m[92m   Compiling[0m propchain-dex v1.0.0 (/home/runner/work/PropChain-contract/PropChain-contract/contracts/dex)
-[1m[92m    Finished[0m `test` profile [optimized + partial debuginfo] target(s) in 15.47s
+[1m[92m    Finished[0m `test` profile [optimized + partial debuginfo] target(s) in 13.56s
 [1m[92m     Running[0m unittests src/lib.rs (target/debug/build/propchain-dex/a615256fa4e3cc65/out/propchain_dex-a615256fa4e3cc65)
 
 running 5 tests
